@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences />
+  <datasources />
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view><datasources /></view>
+      </table>
+    </worksheet>
+  </worksheets>
+</workbook>

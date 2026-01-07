@@ -1,0 +1,9 @@
+{
+  "status": "Optimal",
+  "active_constraints": [],
+  "guardrails_applied": {
+    "max_utilization": 0.85,
+    "sla_floor": 650
+  },
+  "budget_slack": 282.0
+}
